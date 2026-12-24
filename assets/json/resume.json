@@ -1,11 +1,10 @@
 {
   "basics": {
     "name": "Jianchao Wang",
-    "label": "Visiting Research Assistant",
     "image": "",
     "email": "jcwang.goog@gmail.com",
     "url": "https://jcwang-gh.github.io/",
-    "summary": "I work on 3D reconstruction and video generation at Westlake University and am seeking a Ph.D. position starting in 2027.",
+    "summary": "I study 3D/4D reconstruction and geometry-aware video generation. I am seeking a Ph.D. position starting in 2027.",
     "location": {
       "address": "#600 Dunyu Road, Xihu District",
       "postalCode": "310030",
@@ -29,7 +28,7 @@
       "location": "Hangzhou, China",
       "startDate": "2026-05",
       "endDate": "2026-12",
-      "summary": "Prof. Yuliang Xiu is my advisor for this visiting research assistantship."
+      "summary": "I worked on EPEA-BA and Video Virtual Try-On under the supervision of Prof. Yuliang Xiu."
     }
   ],
   "education": [

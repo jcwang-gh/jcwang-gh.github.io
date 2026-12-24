@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Visiting Research Assistant · <a href='https://engineering.westlake.edu.cn/'>School of Engineering, Westlake University</a> · Advised by Prof. Yuliang Xiu
+subtitle: Seeking a Ph.D. position starting in 2027
 profile:
   align: right
   image: wjc-2.png
@@ -20,7 +20,7 @@ announcements:
   limit: 3
 ---
 
-I’m looking for a **Ph.D. position starting in 2027**. My research focuses on 3D/4D reconstruction and geometry-aware video generation.
+My research focuses on 3D/4D reconstruction and geometry-aware video generation.
 I am particularly interested in extending geometric reasoning to world models and physical AI.
 
 I earned my B.Eng. in Software Engineering at Nanjing University of Aeronautics and Astronautics in 2023.
@@ -32,7 +32,10 @@ and the EFA-GS repository has {{ efa_gs_metrics.github.count }} GitHub stars.
 Parthsarthi Rawat’s DENSER built on EFA-GS and won the SoccerNet 2026 Novel View Synthesis Challenge.
 [Challenge results](https://arxiv.org/html/2607.07320v1#S4.SS4)
 
-- At Westlake, I initiated **EPEA-BA** to study how approximation errors propagate between cameras and 3D points in bundle adjustment.
+From May to December 2026, I was a visiting research assistant at [Westlake University’s School of Engineering](https://engineering.westlake.edu.cn/).
+I worked on two projects under the supervision of Prof. Yuliang Xiu.
+
+- I started **EPEA-BA** to study how approximation errors propagate between cameras and 3D points in bundle adjustment.
   I derived error-transfer equations for both elimination orders and analyzed how viewing geometry can amplify small camera rotation errors into
   large compensating displacements of distant 3D points.
 
