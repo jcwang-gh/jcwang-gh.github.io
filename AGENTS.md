@@ -4,7 +4,7 @@
 
 This academic site uses Jekyll and al-folio. The homepage is `_pages/about.md`. Other content lives in `_pages/`, `_news/`, `_projects/`, `_books/`, and `_bibliography/`. Shared templates are in `_layouts/` and `_includes/`, plugins in `_plugins/`, and utility scripts in `_scripts/` and `bin/`.
 
-`assets/json/resume.json` supplies the CV page, and `assets/pdf/English_CV.pdf` is its downloadable version. `_data/cv.yml` supplies the fallback CV layout. Social links and repository lists live in `_data/`. Frontend assets live under `assets/`, with Sass sources in `_sass/`.
+`assets/json/resume.json` supplies the CV page, and `assets/pdf/Jianchao_Wang_CV.pdf` is its downloadable version. `_data/cv.yml` supplies the fallback CV layout. Social links and repository lists live in `_data/`. Frontend assets live under `assets/`, with Sass sources in `_sass/`.
 
 ## Media and Git LFS
 
