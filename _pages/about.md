@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Seeking a Ph.D. position starting in 2027
+subtitle: <strong class="font-weight-bold">Seeking a Ph.D. position starting in 2027</strong>
 profile:
   align: right
   image: wjc-2.png
